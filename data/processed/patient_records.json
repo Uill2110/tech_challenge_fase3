@@ -1,0 +1,21 @@
+{
+  "P001": {
+    "patient_id": "P001",
+    "exams_pending": [
+      "Hemograma",
+      "Glicemia de jejum",
+      "Raio-X de tórax"
+    ],
+    "history": [
+      "Alta recente por pneumonia",
+      "Acompanhamento pós-alta"
+    ]
+  },
+  "P002": {
+    "patient_id": "P002",
+    "exams_pending": [],
+    "history": [
+      "Controle de hipertensão"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+# Fine-tuning
+transformers>=4.36.0
+datasets>=2.16.0
+peft>=0.8.0
+trl>=0.7.0
+torch>=2.0.0
+accelerate>=0.25.0
+
+# LangChain / LangGraph
+langchain>=0.1.0
+langchain-community>=0.0.20
+langgraph>=0.0.20
+
+# Utilitários
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pandas>=2.0.0
+
+# Logging (opcional estruturado)
+# structlog>=24.0.0
+
+# Testes
+pytest>=7.0.0

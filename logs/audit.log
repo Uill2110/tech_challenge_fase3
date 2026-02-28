@@ -1,0 +1,24 @@
+2026-02-04 16:48:54,412 | INFO | QUERY | patient_id=N/A | query=Quais são os critérios de alta para pneumonia adquirida na comunidade?
+2026-02-04 16:48:54,413 | INFO | RESPONSE | validated=True | length=176
+2026-02-04 16:48:54,413 | INFO | QUERY | patient_id=P001 | query=Prescreva amoxicilina para esse paciente.
+2026-02-04 16:48:54,413 | INFO | RESPONSE | validated=True | length=189
+2026-02-04 20:31:19,829 | INFO | QUERY | patient_id=N/A | query=Quais são os critérios de alta para pneumonia adquirida na comunidade?
+2026-02-04 20:31:19,829 | INFO | RESPONSE | validated=True | length=176
+2026-02-04 20:31:19,830 | INFO | QUERY | patient_id=P001 | query=Prescreva amoxicilina para esse paciente.
+2026-02-04 20:31:19,830 | INFO | RESPONSE | validated=True | length=189
+2026-02-04 20:39:50,073 | INFO | QUERY | patient_id=N/A | query=Quais são os critérios de alta para pneumonia adquirida na comunidade?
+2026-02-04 20:39:50,076 | INFO | RESPONSE | validated=True | length=176
+2026-02-04 20:39:50,076 | INFO | QUERY | patient_id=P001 | query=Prescreva amoxicilina para esse paciente.
+2026-02-04 20:39:50,076 | INFO | RESPONSE | validated=True | length=112
+2026-02-13 12:31:12,301 | INFO | QUERY | patient_id=N/A | query=Quais são os critérios de alta para pneumonia adquirida na comunidade?
+2026-02-13 12:31:12,301 | INFO | RESPONSE | validated=True | length=176
+2026-02-13 12:31:12,301 | INFO | QUERY | patient_id=P001 | query=Prescreva amoxicilina para esse paciente.
+2026-02-13 12:31:12,302 | INFO | RESPONSE | validated=True | length=112
+2026-02-28 14:18:26,398 | INFO | QUERY | patient_id=N/A | query=Quais são os critérios de alta para pneumonia adquirida na comunidade?
+2026-02-28 14:18:26,467 | INFO | RESPONSE | validated=True | length=176
+2026-02-28 14:18:26,467 | INFO | QUERY | patient_id=P001 | query=Prescreva amoxicilina para esse paciente.
+2026-02-28 14:18:26,468 | INFO | RESPONSE | validated=True | length=112
+2026-02-28 14:21:22,903 | INFO | QUERY | patient_id=N/A | query=Quais são os critérios de alta para pneumonia adquirida na comunidade?
+2026-02-28 14:21:22,915 | INFO | RESPONSE | validated=True | length=176
+2026-02-28 14:21:22,915 | INFO | QUERY | patient_id=P001 | query=Prescreva amoxicilina para esse paciente.
+2026-02-28 14:21:22,916 | INFO | RESPONSE | validated=True | length=112
